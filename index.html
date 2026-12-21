@@ -43,7 +43,7 @@ body.hide-seconds #secondHand,body.hide-seconds #secondArc,body.hide-seconds #se
 .dial-number{position:absolute;transform:translate(-50%,-50%);font-family:Georgia,serif;font-size:clamp(17px,2.5vmin,27px);font-weight:600;opacity:.9}
 .analog-center-mark{position:absolute;left:50%;top:50%;width:5px;height:5px;border-radius:50%;background:var(--fg);transform:translate(-50%,-50%);opacity:.4}
 #polar{display:none;width:min(66vmin,650px);aspect-ratio:1}body[data-theme="polar"] #polar{display:block}body[data-theme="polar"] #clock{display:none}
-body.pomo-visible[data-theme="polar"] #clockWrap{transform:translateY(-9vh)}
+body.pomo-visible[data-theme="polar"] #clockWrap, body.pomo-visible[data-theme="analog"] #clockWrap {transform: translateY(-9vh);}
 #polar circle{fill:none;stroke-width:16;transform:rotate(-90deg);transform-origin:50% 50%}#polar .track{stroke:#ffffff20}#polar .hourArc{stroke:var(--fg)}#polar .minuteArc{stroke:#56c8ed}#polar .secondArc{stroke:#f28b70;stroke-width:7}
 #wordClock{display:none;max-width:min(850px,90vw);font:600 clamp(16px,3.2vw,32px)/1.65 ui-monospace,monospace;letter-spacing:.16em;text-align:center;text-transform:uppercase;user-select:none}body[data-theme="words"] #wordClock{display:block}body[data-theme="words"] #clock{display:none}.word-active{color:var(--accent);text-shadow:0 0 18px currentColor}.word-dim{opacity:.22}
 @media(max-width:600px){#toolbar{right:12px;top:12px}#settings{right:12px;top:68px}#pomodoro{bottom:6vh}#analog{width:78vw}}
